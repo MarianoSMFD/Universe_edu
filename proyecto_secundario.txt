@@ -1,0 +1,49 @@
+Estructura para el proyecto de gestión de alumnos Secundario Universe. 
+- Estructura del proyecto. 
+- Actores que participan en el proyecto. 
+- Casos de uso para el proyecto. 
+- Casos de prueba para el proyecto. 
+- Ciclo de Vida del proyecto. 
+***************************************************
+- Estructura del proyecto: Enfoque solo ADMINISTRATIVO
+  1) Accede el usuario a través de una página web. 
+  2) - Usuario estudiante accede a través de un login, 
+      Si está activo, accede, 
+      Si no, muestra mensaje de comunicarse con administración o visitar instituto. 
+     - Usuario Administrador: 
+       Puede ver una pantalla tipo dashboard, con todas las cuentas del sistema. Puede dar de alta, baja y modificaciones a los usuarios. 
+     - Usuario Profesor: 
+       Actividades pueden hacer: 
+       Estudiante: - puede consultar notas. 
+                   - materias (plan de estudio) - validación del año del cursado. 
+                   - mensajería ? (a futuro)
+                   - calendario (consulta que horarios y que días tiene que materia)
+                   - consulta de cuándo tienen exámenes de que materia. 
+       Profesor:   - Carga de exámenes con las fechas de que materia. 
+                   - Cargan notas parciales, trabajos prácticos. (tipo de nota: parcial o final)
+       Administrador(super usuario):  - PUEDE HACER TODO lo que hacen los otros actores. 
+       Secretarios Administrativo: - Carga las notas finales, por alumno y por materia. (tipo de nota:  parcial o final)
+
+       Preceptor: - Actas de los alumnos - aprueban o desaprueban. 
+                  - Registra asistencias - ausencias. 
+                  - Actas de comportamientos - amonestaciones. 
+
+       Profesor  - Reporte de alumnos aprobados. 
+                 - 
+       Administrador: TODOS LOS REPORTES. 
+
+       Estudiante - Notas. 
+
+       Secretarios - 
+
+       Preguntas: Preguntar al profesor la frecuencia de los trabajos prácticos, parciales o finales. 
+                 - Ver temas de las estructuración de 
+                 - Ver tareas que tiene que hacer el preceptor (todos los roles) y documentarlas bien. 
+
+      Tareas: Alejo: profesor y preceptor. 
+              Ariel: Secretario y Administrador (super usuario). 
+              Teo: Estudiante, padres y directivos. 
+       
+
+       
+       
